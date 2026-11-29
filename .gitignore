@@ -1,0 +1,38 @@
+# Python & backend environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.pytest_cache/
+.coverage
+coverage/
+htmlcov/
+
+# Local SQLite databases & runtime data
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+backend/data/
+
+# Frontend dependencies, build output, and audit artifacts
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/audit.json
+
+# Environment files & secrets
+.env
+.env.*
+!.env.example
+
+# Logs & OS/editor files
+*.log
+logs/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
